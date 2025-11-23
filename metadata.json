@@ -1,0 +1,5 @@
+{
+  "name": "Agenda AI",
+  "description": "A smart to-do list app with AI subtask breakdown and scheduled notifications using Mantine Dates.",
+  "requestFramePermissions": []
+}
